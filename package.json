@@ -11,6 +11,7 @@
     "db:push": "prisma db push",
     "db:studio": "prisma studio",
     "dev": "next dev --turbo",
+    "tunnel": "untun tunnel http://localhost:3000",
     "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,mdx}\" --cache",
     "format:write": "prettier --write \"**/*.{ts,tsx,js,jsx,mdx}\" --cache",
     "postinstall": "prisma generate",
@@ -55,7 +56,8 @@
     "tailwindcss": "^4.0.15",
     "tw-animate-css": "^1.3.8",
     "typescript": "^5.8.2",
-    "typescript-eslint": "^8.27.0"
+    "typescript-eslint": "^8.27.0",
+    "untun": "^0.1.3"
   },
   "ct3aMetadata": {
     "initVersion": "7.39.3"
